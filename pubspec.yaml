@@ -1,0 +1,34 @@
+name: quran_gw
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management  
+  provider: ^6.1.2
+
+  # HTTP Client untuk api call
+  http: ^1.2.2
+
+  # Cache Network Image
+  # cachhe_networki_image: ^3.4.1
+
+  #HTML Rendering untuk deskripsi surah
+  flutter_html: ^3.0.0-beta.2
+
+  # Audio Player
+  audioplayers: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
